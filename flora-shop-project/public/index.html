@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ФЛОРА — цветочная студия. Авторские букеты, свежие цветы и доставка с заботой.">
+<title>ФЛОРА — цветы с чувством</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+:root{--ink:#282b25;--muted:#77796f;--cream:#f7f6f0;--sage:#dfe5d8;--green:#596b50;--line:#e6e5dc;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.topbar{background:#596b50;color:white;text-align:center;padding:9px 16px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}.header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:var(--cream)}.logo{font-family:'Playfair Display',serif;font-size:30px;letter-spacing:5px}.logo span{color:#839276}.nav{display:flex;gap:32px;font-size:13px;color:#55584f}.nav a:hover{color:var(--green)}.cart{border:1px solid #c9cbbf;border-radius:30px;padding:11px 17px;background:transparent;font-size:12px}.hero{padding:42px 7% 76px;display:grid;grid-template-columns:1fr 1.05fr;gap:5%;align-items:center;min-height:570px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:600}.hero h1{font-family:'Playfair Display',serif;font-size:clamp(48px,6vw,82px);font-weight:400;line-height:1.04;margin:22px 0}.hero h1 em{color:#84947a;font-weight:400}.hero p{color:var(--muted);font-size:15px;line-height:1.8;max-width:420px}.actions{display:flex;align-items:center;gap:20px;margin-top:30px}.btn{display:inline-block;background:var(--green);color:white;padding:15px 25px;border:0;border-radius:2px;font-size:12px;letter-spacing:.5px;transition:.2s}.btn:hover{background:#40513a;transform:translateY(-2px)}.text-link{font-size:12px;border-bottom:1px solid #aeb4a5;padding-bottom:5px}.hero-image{height:480px;position:relative;background:#e6e4d8;overflow:hidden}.hero-image img{width:100%;height:100%;object-fit:cover}.hero-note{position:absolute;bottom:20px;left:-18px;background:#f7f6f0;padding:16px 21px;font-family:'Playfair Display',serif;font-size:17px;box-shadow:0 8px 30px #00000012}.section{padding:82px 7%}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:32px}.section h2{font:400 clamp(34px,4vw,48px) 'Playfair Display',serif;margin:12px 0 0}.section-intro{font-size:13px;color:var(--muted);max-width:320px;line-height:1.7}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:25px 0 30px}.filter{border:1px solid #d9dbd1;background:transparent;border-radius:30px;padding:9px 16px;font-size:11px;color:#666}.filter.active,.filter:hover{background:var(--green);color:white;border-color:var(--green)}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.product{min-width:0}.product-img{height:320px;background:#e9e7dd;overflow:hidden;position:relative}.product-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.product:hover .product-img img{transform:scale(1.04)}.tag{position:absolute;top:14px;left:14px;background:#f7f6f0;padding:7px 10px;font-size:9px;letter-spacing:1px;text-transform:uppercase}.product-info{padding:16px 2px;display:flex;justify-content:space-between;gap:12px}.product h3{font:400 21px 'Playfair Display',serif;margin:0 0 6px}.product small{font-size:11px;color:var(--muted)}.price{font-size:13px;font-weight:600;white-space:nowrap}.add{display:block;width:100%;border:1px solid #cdd1c5;background:transparent;padding:12px;font-size:11px;letter-spacing:.5px}.add:hover{background:var(--green);color:white;border-color:var(--green)}.story{background:var(--sage);display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center;padding:80px 10%}.story-photo{height:430px;overflow:hidden}.story-photo img{width:100%;height:100%;object-fit:cover}.story h2{font:400 46px 'Playfair Display',serif;line-height:1.13;margin:15px 0}.story p{font-size:14px;color:#62695d;line-height:1.9}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:65px 7%;text-align:center}.value{padding:15px}.value .symbol{font:32px 'Playfair Display',serif;color:#84947a}.value h3{font:400 20px 'Playfair Display',serif;margin:12px 0 8px}.value p{font-size:12px;color:var(--muted);line-height:1.7;max-width:230px;margin:auto}.cta{margin:20px 7% 80px;background:#e8e8df;padding:55px 25px;text-align:center}.cta h2{font:400 42px 'Playfair Display',serif;margin:12px}.cta p{color:var(--muted);font-size:13px;margin-bottom:25px}.footer{background:#30372d;color:#f6f5ee;padding:55px 7% 25px}.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:45px}.footer .logo{font-size:28px}.footer p,.footer a{font-size:12px;color:#c5c9bd;line-height:1.9}.footer h4{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;font-weight:500}.footer-bottom{border-top:1px solid #ffffff25;padding-top:20px;color:#aeb5a8;font-size:10px;display:flex;justify-content:space-between}.modal{display:none;position:fixed;inset:0;background:#171b16a8;z-index:5;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-box{background:var(--cream);width:min(480px,100%);padding:30px;position:relative;max-height:90vh;overflow:auto}.close{position:absolute;right:18px;top:14px;border:0;background:none;font-size:25px}.modal h2{font:400 32px 'Playfair Display',serif}.cart-list{font-size:13px;line-height:1.8}.cart-row{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:9px 0}.total{display:flex;justify-content:space-between;font-weight:700;margin:18px 0}.field{width:100%;padding:13px;margin:6px 0 12px;border:1px solid #d8d9cf;background:white;font:13px 'DM Sans',sans-serif}.empty{color:var(--muted);font-size:13px}
+@media(max-width:800px){.header{padding:0 5%;height:72px}.nav{display:none}.hero{grid-template-columns:1fr;padding:45px 6% 60px;gap:30px}.hero-image{height:390px}.hero-note{left:10px}.section{padding:65px 6%}.products{grid-template-columns:repeat(2,1fr);gap:18px}.product-img{height:260px}.story{grid-template-columns:1fr;padding:60px 7%;gap:30px}.story-photo{height:350px}.values{padding:45px 5%;gap:8px}.cta{margin:10px 5% 60px}}@media(max-width:520px){.topbar{font-size:9px}.logo{font-size:25px}.hero h1{font-size:53px}.hero-image{height:330px}.section-head{display:block}.section-intro{margin-top:15px}.products{grid-template-columns:1fr 1fr;gap:12px}.product-img{height:210px}.product h3{font-size:18px}.product-info{display:block}.price{display:block;margin-top:7px}.values{grid-template-columns:1fr}.story h2{font-size:39px}.footer-bottom{gap:10px;flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="topbar">Свежие цветы каждый день · Доставка с заботой</div>
+<header class="header">
+  <a class="logo" href="#">ФЛОРА<span>.</span></a>
+  <nav class="nav"><a href="#catalog">Каталог</a><a href="#about">О студии</a><a href="#delivery">Доставка</a><a href="#contacts">Контакты</a></nav>
+  <button class="cart" onclick="openCart()">Корзина · <span id="cart-count">0</span></button>
+</header>
+<main>
+<section class="hero">
+  <div>
+    <div class="eyebrow">Цветочная студия · С любовью к деталям</div>
+    <h1>Цветы,<br>которые <em>говорят</em></h1>
+    <p>Создаём букеты с настроением — для важных слов, тёплых встреч и просто хорошего дня.</p>
+    <div class="actions"><a class="btn" href="#catalog">Выбрать букет</a><a class="text-link" href="#about">Наша история</a></div>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1520763185298-1b434c919abs?auto=format&fit=crop&w=1200&q=85" alt="Нежный букет цветов">
+    <div class="hero-note">Красота — в каждом лепестке</div>
+  </div>
+</section>
+<section class="section" id="catalog">
+  <div class="section-head"><div><div class="eyebrow">Выбрали для вас</div><h2>Букеты с характером</h2></div><p class="section-intro">Каждая композиция собрана вручную из свежих сезонных цветов.</p></div>
+  <div class="filters">
+    <button class="filter active" data-filter="all">Все букеты</button><button class="filter" data-filter="gentle">Нежные</button><button class="filter" data-filter="bright">Яркие</button><button class="filter" data-filter="classic">Классика</button>
+  </div>
+  <div class="products" id="products">
+    <article class="product" data-category="gentle"><div class="product-img"><img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=800&q=85" alt="Букет розовых цветов"><span class="tag">Бестселлер</span></div><div class="product-info"><div><h3>Нежное утро</h3><small>Пионовидные розы, сезонная зелень</small></div><span class="price">4 900 ₽</span></div><button class="add" onclick="addToCart('Нежное утро',4900)">Добавить в корзину</button></article>
+    <article class="product" data-category="bright"><div class="product-img"><img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=800&q=85" alt="Яркий букет тюльпанов"></div><div class="product-info"><div><h3>Солнечный день</h3><small>Тюльпаны, нарциссы, мимоза</small></div><span class="price">3 600 ₽</span></div><button class="add" onclick="addToCart('Солнечный день',3600)">Добавить в корзину</button></article>
+    <article class="product" data-category="classic"><div class="product-img"><img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=800&q=85" alt="Букет белых роз"><span class="tag">Новинка</span></div><div class="product-info"><div><h3>Белая история</h3><small>Белые розы, эвкалипт</small></div><span class="price">5 200 ₽</span></div><button class="add" onclick="addToCart('Белая история',5200)">Добавить в корзину</button></article>
+    <article class="product" data-category="gentle"><div class="product-img"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=800&q=85" alt="Пастельная цветочная композиция"></div><div class="product-info"><div><h3>Тихая нежность</h3><small>Ранункулюсы, маттиола</small></div><span class="price">4 300 ₽</span></div><button class="add" onclick="addToCart('Тихая нежность',4300)">Добавить в корзину</button></article>
+    <article class="product" data-category="bright"><div class="product-img"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=85" alt="Разноцветный букет"></div><div class="product-info"><div><h3>Яркий момент</h3><small>Герберы, кустовые розы</small></div><span class="price">3 900 ₽</span></div><button class="add" onclick="addToCart('Яркий момент',3900)">Добавить в корзину</button></article>
+    <article class="product" data-category="classic"><div class="product-img"><img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=800&q=85" alt="Авторский букет"></div><div class="product-info"><div><h3>Флора № 01</h3><small>Авторская сезонная композиция</small></div><span class="price">5 700 ₽</span></div><button class="add" onclick="addToCart('Флора № 01',5700)">Добавить в корзину</button></article>
+  </div>
+</section>
+<section class="story" id="about">
+  <div class="story-photo"><img src="https://images.unsplash.com/photo-1457089328109-e5d9bd499191?auto=format&fit=crop&w=1000&q=85" alt="Работа флориста с цветами"></div>
+  <div><div class="eyebrow">Немного о нас</div><h2>Больше, чем просто цветы</h2><p>«ФЛОРА» — небольшая цветочная студия, где к каждому букету относятся как к маленькому произведению искусства. Мы любим естественную красоту, необычные сочетания и внимание к деталям.</p><p>Подбираем свежие цветы, бережно собираем композиции и помогаем вам дарить эмоции.</p><a class="text-link" href="#contacts">Познакомиться ближе</a></div>
+</section>
+<section class="values">
+  <div class="value"><div class="symbol">✳</div><h3>Свежесть каждый день</h3><p>Тщательно отбираем цветы и следим за их качеством.</p></div>
+  <div class="value"><div class="symbol">♡</div><h3>Собрано с душой</h3><p>Каждый букет создаём вручную и с вниманием к деталям.</p></div>
+  <div class="value" id="delivery"><div class="symbol">↗</div><h3>Доставка с заботой</h3><p>Аккуратно упакуем и доставим ваш букет к нужному моменту.</p></div>
+</section>
+<section class="cta"><div class="eyebrow">Не нашли свой букет?</div><h2>Создадим особенный</h2><p>Расскажите, какое настроение хотите передать — мы поможем с выбором.</p><a class="btn" href="https://t.me/" target="_blank" rel="noopener">Обсудить букет</a></section>
+</main>
+<footer class="footer" id="contacts">
+  <div class="footer-top"><div><a class="logo" href="#">ФЛОРА.</a><p>Цветочная студия<br>Цветы с чувством и смыслом.</p></div><div><h4>Навигация</h4><p><a href="#catalog">Каталог</a><br><a href="#about">О студии</a><br><a href="#delivery">Доставка</a></p></div><div><h4>Связаться</h4><p>+7 (900) 000-00-00<br>hello@flora.ru<br>Ежедневно, 09:00–21:00</p></div><div><h4>Мы в соцсетях</h4><p><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a><br><a href="https://t.me/" target="_blank" rel="noopener">Telegram</a></p></div></div>
+  <div class="footer-bottom"><span>© 2026 ФЛОРА. Все права защищены.</span><span>Сделано с любовью к цветам ♡</span></div>
+</footer>
+<div class="modal" id="cart-modal" onclick="if(event.target===this)closeCart()"><div class="modal-box"><button class="close" onclick="closeCart()">×</button><div class="eyebrow">Ваш выбор</div><h2>Корзина</h2><div id="cart-items" class="cart-list"></div><div class="total"><span>Итого</span><span id="cart-total">0 ₽</span></div><form onsubmit="checkout(event)">
+<label for="customer-name" style="font-size:12px">Ваше имя</label><input class="field" id="customer-name" placeholder="Например, Анна" required maxlength="80">
+<label for="customer-phone" style="font-size:12px">Телефон</label><input class="field" id="customer-phone" placeholder="+7 (___) ___-__-__" required maxlength="30">
+<label for="customer-address" style="font-size:12px">Адрес доставки в Красноярске</label><input class="field" id="customer-address" placeholder="Улица, дом, квартира" required maxlength="250">
+<label for="payment-method" style="font-size:12px">Способ оплаты</label><select class="field" id="payment-method"><option value="cash">При получении — наличными или картой</option><option value="online">Онлайн — банковской картой / СБП</option></select>
+<label for="customer-comment" style="font-size:12px">Комментарий к заказу (необязательно)</label><textarea class="field" id="customer-comment" placeholder="Желаемое время доставки, открытка..." maxlength="500" rows="3"></textarea>
+<button class="btn" style="width:100%" type="submit">Отправить заказ</button></form><p style="font-size:10px;color:#888">Заказ будет отправлен в Telegram магазина. Онлайн-оплата станет доступна после подключения платёжного аккаунта.</p></div></div>
+<script>
+let cart=[];
+function addToCart(name,price){let item=cart.find(x=>x.name===name);if(item)item.qty++;else cart.push({name,price,qty:1});renderCart();document.getElementById('cart-count').textContent=cart.reduce((s,x)=>s+x.qty,0)}
+function renderCart(){let el=document.getElementById('cart-items');if(!cart.length){el.innerHTML='<p class="empty">Пока здесь пусто. Выберите букет из каталога.</p>'}else{el.innerHTML=cart.map((x,i)=>`<div class="cart-row"><span>${x.name} × ${x.qty}</span><span>${(x.price*x.qty).toLocaleString('ru-RU')} ₽ <button aria-label="Удалить" onclick="removeItem(${i})" style="border:0;background:none;color:#888">×</button></span></div>`).join('')}document.getElementById('cart-total').textContent=cart.reduce((s,x)=>s+x.price*x.qty,0).toLocaleString('ru-RU')+' ₽'}
+function removeItem(i){cart.splice(i,1);renderCart();document.getElementById('cart-count').textContent=cart.reduce((s,x)=>s+x.qty,0)}
+function openCart(){renderCart();document.getElementById('cart-modal').classList.add('open')}function closeCart(){document.getElementById('cart-modal').classList.remove('open')}
+async function checkout(e){
+ e.preventDefault();
+ if(!cart.length){alert('Добавьте букет в корзину.');return}
+ const button=e.submitter; button.disabled=true; button.textContent='Отправляем...';
+ const payload={
+  customer:{name:document.getElementById('customer-name').value.trim(),phone:document.getElementById('customer-phone').value.trim(),address:document.getElementById('customer-address').value.trim(),comment:document.getElementById('customer-comment').value.trim()},
+  paymentMethod:document.getElementById('payment-method').value,
+  items:cart.map(x=>({name:x.name,qty:x.qty}))
+ };
+ try{
+  const response=await fetch('/api/orders',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+  const result=await response.json();
+  if(!response.ok) throw new Error(result.error||'Не удалось отправить заказ');
+  cart=[];renderCart();document.getElementById('cart-count').textContent='0';closeCart();
+  if(result.confirmationUrl){window.location.href=result.confirmationUrl;}
+  else{alert('Спасибо! Заказ отправлен в магазин. Мы свяжемся с вами для подтверждения.');}
+ }catch(err){alert(err.message+'\nПопробуйте ещё раз или свяжитесь с магазином.');}
+ finally{button.disabled=false;button.textContent='Отправить заказ';}
+}
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.product').forEach(p=>p.style.display=btn.dataset.filter==='all'||p.dataset.category===btn.dataset.filter?'':'none')}));
+</script>
+</body></html>
